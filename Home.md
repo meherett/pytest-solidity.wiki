@@ -102,6 +102,3 @@ pytest --cobra MetaCoin.json
 ## Further help
 ##### PyTest
 Go check out the [PyTest](http://pytest.org).
-
-## Author
-##### # MEHERET TESFAYE [@meherett](http://github.com/meherett).
